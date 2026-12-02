@@ -7,7 +7,6 @@ description = KMBox provides API to access emails in storages in the MBox format
 
 documentationinheaders = true
 
-headerdirs += .
 sourcedirs += .
 
 outputformats = HTML

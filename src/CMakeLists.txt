@@ -74,7 +74,11 @@ install(
 )
 
 ecm_qt_install_logging_categories(EXPORT KMBOX FILE kmbox.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6Mbox kmbox.qdocconf)
+ecm_generate_qdoc(KPim6Mbox kmbox.qdocconf
+    HEADERS
+        ${KMbox_HEADERS}
+        kmbox_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6Mbox
     PACKAGE_NAME "KPim6Mbox"

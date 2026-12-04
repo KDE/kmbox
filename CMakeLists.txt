@@ -118,7 +118,7 @@ else()
     add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
     add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
 endif()
-ecm_set_disabled_deprecation_versions(QT 6.12.0 KF 6.32.0 )
+ecm_set_disabled_deprecation_versions(QT 6.12.0 KF 6.33.0 )
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
     # Not setting for GNU due to too many warnings related to private members of base classes or around lambdas
     # see e.g. https://gcc.gnu.org/bugzilla/show_bug.cgi?id=56556 or https://gcc.gnu.org/bugzilla/show_bug.cgi?id=79328
